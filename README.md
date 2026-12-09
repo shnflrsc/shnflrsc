@@ -1,20 +1,23 @@
-# Hi, I'm Darl 👋
+# Darl Shanen Floresca
 
-I'm a **BS Information Technology student at Bulacan State University** interested in building practical software and learning how systems work beyond the frontend.
+BS Information Technology student at Bulacan State University, Philippines.
 
-* ☁️ Interested in **Cloud, DevOps, and Backend Development**
-* 💻 Building with **Java, Spring Boot, TypeScript, Next.js, PostgreSQL, and Docker**
-* 🏗️ Currently learning more about **API design, system architecture, AWS, and Linux**
-* 🌱 Contributor to student tech communities and open-source projects
-* 🇵🇭 Based in the Philippines
+Interested in backend engineering, automation, and cloud computing. I build software that solves practical problems.
 
-### What I'm working on
+## Experience
 
-* **BetterMeycauayan** — an open-source civic-tech project making local government information and services easier to access
-* **Sparky API** — a Spring Boot REST API project for practicing backend development, databases, Docker, and API design
+- Former Technical Community Officer Intern — Edukasyon.ph
+- Founding Skill Builder Chairperson — AWS Student Builder Group BulSU
+- Technical Support Officer — BulSU Microsoft Student Community
 
-### Currently exploring
+## Projects
 
-`AWS` · `DevOps` · `Backend Engineering` · `System Design` · `PostgreSQL` · `Linux` · `Docker`
+- [Geary](https://geary.bulsu.tools) — Student guides for Bulacan State University.
+- [BetterMeycauayan](https://bettermeycauayan.org) — Community-led civic portal for the City of Meycauayan.
+- [Google Meet Auto Attendance Checker](https://github.com/shnflrsc/GoogleMeetAutoAttendanceChecker) — Production-tested attendance automation.
 
-> I like building things, breaking them, figuring out why they broke, and building them better.
+## Technologies
+
+TypeScript, JavaScript, Python, Java, SQL, Rust, AWS.
+
+Currently seeking backend engineering internship opportunities.
