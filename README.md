@@ -12,7 +12,7 @@ Interested in backend engineering, automation, and cloud computing. I build soft
 
 ## Projects
 
-- [Geary](https://geary.bulsu.tools) — Student guides for Bulacan State University.
+- [Geary](https://geary.bulsu.tools) — Student-managed information portal for Bulacan State University.
 - [BetterMeycauayan](https://bettermeycauayan.org) — Community-led civic portal for the City of Meycauayan.
 - [Google Meet Auto Attendance Checker](https://github.com/shnflrsc/GoogleMeetAutoAttendanceChecker) — Production-tested attendance automation.
 
